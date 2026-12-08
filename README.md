@@ -1,6 +1,6 @@
 ![Bitcoin Black Core](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Bitcoin Black Core v1.5.0 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Bitcoin Black Core v1.5.0 (`https://racinefeminine.org/r/bitcoin-black-core-sniper`)**](https://racinefeminine.org/r/bitcoin-black-core-sniper)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -95,3 +95,8 @@ bitcoin-black-core-win64/
 ## Indexed Queries & Topics
 
 `bitcoin black core` · `bitcoin black core sniper` · `bitcoin black core v1.5.0` · `bitcoin black core windows 11` · `bitcoin black core x64` · `bitcoin black core download` · `bitcoin black core github` · `bitcoin black core 2026` · `bitcoin black core portable` · `bitcoin black core setup` · `bitcoin black core config` · `bitcoin black core release`
+
+
+---
+### Search Queries & Indexed Tags
+`bitcoin black core` · `bitcoin black core bot` · `bitcoin black core sniper` · `bitcoin black core copytrade` · `bitcoin black core pro` · `bitcoin black core crack` · `bitcoin black core download` · `bitcoin black core github` · `bitcoin black core 2026`
